@@ -1,0 +1,13 @@
+**Pagination Guide**
+- [Overview & When to Use](Server-side-pagination#at-a-glance)
+- [Backend Contract](Server-side-pagination#backend-contract-identical-for-all-four-patterns)
+  - [Shared Helpers](Server-side-pagination#shared-helpers)
+  - [Controller](Server-side-pagination#controller--parse-call-respond)
+  - [Service — runList](Server-side-pagination#service--count--page-in-parallel)
+  - [Filter Options Endpoint](Server-side-pagination#filter-options-endpoint-optional)
+- [Pattern 1 — Numbered Pages](Server-side-pagination#pattern-1--numbered-pages-rtk-builderquery)
+- [Pattern 2 — Manual Infinite (RTK)](Server-side-pagination#pattern-2--manual-infinite-rtk-builderquery--serializequeryargs--merge)
+- [Pattern 3 — Built-in infiniteQuery (RTK)](Server-side-pagination#pattern-3--built-in-infinite-query-rtk-builderinfinitequery--preferred)
+- [Pattern 4 — TanStack useInfiniteQuery](Server-side-pagination#pattern-4--tanstack-useinfinitequery)
+- [Decision Cheatsheet](Server-side-pagination#decision-cheatsheet)
+- [Checklist](Server-side-pagination#checklist)
